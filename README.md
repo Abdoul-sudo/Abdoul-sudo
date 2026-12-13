@@ -1,56 +1,5 @@
-<h2 align="center">
-  <img src="https://media1.giphy.com/media/g0jg6lMcNORSlOv9Zb/giphy.gif" width="50"/> 
-  Welcome to My Profile!
-</h2>
+<img src="assets/hero.svg" width="100%" alt="Abdoul Wahhaab ISMAEL, freelance full-stack developer at AWI Tech. Web apps by day, games by night.">
 
-<p align="center">
-  <img src="https://media1.giphy.com/media/zhYSVCirREeIZtONCI/giphy.gif" width="230">
-</p>
+<p align="center"><a href="https://awi-tech.com">awi-tech.com</a> &nbsp;·&nbsp; <a href="https://w4hhaab.itch.io">itch.io</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/abdoul-wahhaab">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:contact@awi-tech.com">contact@awi-tech.com</a></p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&color=teal&size=28&vCenter=true&lines=Abdoul+Wahhaab+ISMAEL">
-</p>
-
-<p align="center">
-  Freelance Full-Stack Developer with 4 years of experience.
-  <br>
-  Working under the brand <strong>AWI Tech</strong>, I create digital products and help teams improve their operations.
-</p>
-
-<p align="center">
-  🌐 <a href="https://awi-tech.com"><strong>AWI Tech</strong></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  💼 <a href="https://www.linkedin.com/in/abdoul-ismael-132a40210/"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  ✉️ <a href="mailto:ismaelabdoul7@gmail.com"><strong>Email</strong></a>
-</p>
-
----
-
-## 🛠 Main Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img
-    width="49%"
-    src="https://github-stats-extended.vercel.app/api?username=Abdoul-sudo&show_icons=true&theme=radical&hide_border=true&include_all_commits=true"
-    alt="Abdoul's GitHub Stats"
-  />
-  <img
-    width="49%"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Abdoul-sudo&layout=compact&theme=radical&hide_border=true&langs_count=8"
-    alt="Abdoul's Most Used Languages"
-  />
-</p>
-
+<p align="center"><a href="https://w4hhaab.itch.io/keyborn"><img src="assets/card-keyborn.webp" width="423" alt="Keyborn: a pixel puzzle-platformer where your keys become the path. Soon on Steam."></a><a href="https://w4hhaab.itch.io/astrocode-demo"><img src="assets/card-astrocode.webp" width="423" alt="Astrocode: program a little robot on its way back home. Soon on Steam."></a><a href="https://deadpixelmg.itch.io/pixel-dunking"><img src="assets/card-pixel-dunking.webp" width="423" alt="Pixel Dunking: dash, pass and dunk in fast 2v2 pixel basketball."></a><a href="https://w4hhaab.itch.io/slime-adventure"><img src="assets/card-slime-adventure.webp" width="423" alt="Slime Adventure: a short platformer about a young slime and its rite of passage."></a><a href="https://github.com/Abdoul-sudo/worklog"><img src="assets/card-worklog.webp" width="846" alt="worklog: time, tokens and API cost for Claude Code, with a yearly heatmap and 8 themes. 83 stars."></a><a href="https://github.com/Abdoul-sudo/prompt-enhancer"><img src="assets/card-prompt-enhancer.webp" width="846" alt="prompt-enhancer: turns a short draft into a clear prompt in one click. A Claude Code mod."></a></p>
