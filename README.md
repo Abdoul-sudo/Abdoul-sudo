@@ -1,6 +1,6 @@
 <img src="assets/hero.svg" width="100%" alt="Abdoul Wahhaab ISMAEL, freelance full-stack developer at AWI Tech. Web apps by day, games by night.">
 
-<p align="center"><a href="https://awi-tech.com">awi-tech.com</a> &nbsp;·&nbsp; <a href="https://w4hhaab.itch.io">itch.io</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/abdoul-wahhaab">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:contact@awi-tech.com">contact@awi-tech.com</a></p>
+<p align="center"><a href="https://awi-tech.com"><img src="assets/link-site.svg" alt="Website: https://awi-tech.com"></a> <a href="https://www.instagram.com/ismaelabdoul7/"><img src="assets/link-instagram.svg" alt="Instagram: @ismaelabdoul7"></a> <a href="https://www.linkedin.com/in/abdoul-wahhaab"><img src="assets/link-linkedin.svg" alt="LinkedIn"></a> <a href="mailto:contact@awi-tech.com"><img src="assets/link-mail.svg" alt="Email: contact@awi-tech.com"></a></p>
 
 <p align="center">
 <a href="https://github.com/Abdoul-sudo/worklog"><img src="assets/card-worklog.webp" width="100%" alt="worklog: time, tokens and API cost for Claude Code, with a yearly heatmap and 8 themes. 83 stars."></a><br>
